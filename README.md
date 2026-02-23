@@ -1,0 +1,1 @@
+# Copilot-Screen-Grabber-Plugin
